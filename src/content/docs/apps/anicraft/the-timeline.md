@@ -49,7 +49,7 @@ We can also click and drag to select a range of Frames, and press SHIFT + F5 to 
 
 ![](/assets/uploads/deleteFrames2_corrected.gif)
 
-# Playback
+## Playback
 
 To play our animation, either:
 
