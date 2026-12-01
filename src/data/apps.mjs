@@ -3,14 +3,14 @@ export const apps = [
   ['vectorcraft', 'VectorCraft'], ['filmcraft', 'FilmCraft'], ['lightcraft', 'LightCraft'],
   ['pdfcraft', 'PdfCraft'], ['effectcraft', 'EffectCraft'], ['anicraft', 'AniCraft'], ['designcraft', 'DesignCraft'],
   ['figcraft', 'FigCraft'], ['texturecraft', 'TextureCraft'], ['materialcraft', 'MaterialCraft'],
-  ['soundcraft', 'SoundCraft'], ['wordcraft', 'WordCraft'], ['deckcraft', 'DeckCraft'],
+  ['stencilcraft', 'StencilCraft'], ['soundcraft', 'SoundCraft'], ['wordcraft', 'WordCraft'], ['deckcraft', 'DeckCraft'],
   ['cadcraft', 'CADCraft'], ['gridcraft', 'GridCraft'], ['craft-anything', 'Craft Anything'],
 ];
 
 // The home page's app categories, in its order; the sidebar groups the official apps by them.
 export const appCategories = [
   ['AI and generative media', ['artcraft-studio']],
-  ['Graphics and design', ['photocraft', 'vectorcraft', 'lightcraft', 'designcraft', 'figcraft', 'texturecraft', 'materialcraft']],
+  ['Graphics and design', ['photocraft', 'vectorcraft', 'lightcraft', 'designcraft', 'figcraft', 'texturecraft', 'materialcraft', 'stencilcraft']],
   ['Video and effects', ['filmcraft', 'effectcraft', 'anicraft']],
   ['Audio', ['soundcraft']],
   ['CAD and drafting', ['cadcraft']],

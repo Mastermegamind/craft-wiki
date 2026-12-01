@@ -33,6 +33,7 @@ Find your app in this table. Some apps need a folder as well; replace `<folder>`
 | PhotoCraft | `photocraft-cli` | `mcp` `--automation-read-root` `<folder>` `--automation-write-root` `<folder>` | [Automation](/apps/photocraft/automation/#connect-an-ai-assistant) |
 | SolidCraft | `solidcraft-cli` | `mcp` | [Workflows](/apps/solidcraft/workflows/#automation-and-ai-agents-mcp) |
 | SoundCraft | `soundcraft-cli` | `mcp` | [AI agents](/apps/soundcraft/ai-agents/) |
+| StencilCraft | `stencilcraft-cli` | `mcp` | [Workflows](/apps/stencilcraft/workflows/#use-it-with-an-ai-assistant) |
 | TextureCraft | `texturecraft-cli` | `mcp` `--read-root` `<folder>` `--write-root` `<folder>` | [AI agents](/apps/texturecraft/ai-agents/) |
 | VectorCraft | `vectorcraft-cli` | `mcp` | [AI agents](/apps/vectorcraft/ai-agents/) |
 | WordCraft | `wordcraft-cli` | `mcp` | [AI agents](/apps/wordcraft/ai-agents/) |
