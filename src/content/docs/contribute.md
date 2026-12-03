@@ -3,7 +3,7 @@ title: Contribute to the Craft Apps
 description: Set up a project folder and use a coding assistant to get started on your first Craft Apps pull request.
 ---
 
-You don't need to know how to code to submit fixes, this guide will get you started.
+You don't need to know how to code to submit fixes. This guide will get you started.
 
 ## 1. Set up your coding assistant
 
@@ -27,7 +27,7 @@ Create a dedicated folder such as `Projects/Craft` on a drive with room for down
 
 ## 2. Give your AI a link to this webpage
 
-Ask it to follow the instructions below. Tell it which app you want to help with and share the issue link if you have one. You can also copy and paste the box below.
+Send it this message with the link: “Help me contribute to a Craft App. Use this page as a guide and follow the app's contribution rules.” Add the app name and issue link if you have them. You can also paste the starter prompt below directly into your chat.
 
 ```text
 Help me make my first contribution to the Craft Apps. Use the app and issue I give you. If I haven't chosen an app or issue, help me find one small change to start with.
@@ -51,12 +51,14 @@ https://github.com/storytold/craft-contrib/blob/main/standards/pull-requests.md
 Check the issue comments, recent commits, and existing PRs for overlap. Follow the claims standard to claim the issue or ask to take over an existing PR. When building on someone else's work, preserve their authorship and give credit as the standard describes. Draft any GitHub comments for me to review before posting.
 
 2. Set up and prepare the PR
-Help me set up my fork and local checkout inside this workspace. Show me how to verify that the app builds and what to do first. Before opening the PR, show me the changes, summarize which checks ran and what still needs checking, and draft the description using the PR standard.
+Help me set up my fork and local checkout inside this workspace. Show me how to verify that the app builds and what to do first. Before opening the PR, show me the changes, summarize which checks ran and what still needs checking, and draft the description using the PR standard. Right before opening it, search again for duplicate work as the claims standard describes.
 
 3. Follow the checks and review
-Once we open the PR, monitor its GitHub checks. If one fails, read the logs, fix failures caused by our change, run the relevant checks locally, and push the fix to the same PR branch. Watch the new run and repeat as needed. If the failure also happens on main, follow the PR standard for reporting it. Tell me when the checks pass or what is blocking them.
+Before pushing any update, check for maintainer instructions. If a maintainer has taken the PR into an integration batch or asked us to hold pushes, stop and tell me what is pending.
 
-Keep checking the PR until it reads Merged or it is closed. If a reviewer asks for a change, help me address it promptly. Make the change, run the relevant tests, and update the same PR. Show me what changed and draft a reply for me to review. If you can't keep watching, tell me what is pending and give me the PR link so I can pick up where we left off.
+Wait for CI with one gh pr checks --watch --interval 60. If GitHub rate-limits you, stop and tell me. If a check fails, read the logs. If it also fails on main, follow the PR standard for reporting it. If our change caused the failure, fix it, run the relevant checks locally, and push to the same branch when allowed. Watch the new checks the same way after each push. If two different fixes for the same check fail, leave the PR as a draft, tell me what failed and what you tried, and stop.
+
+Give me the PR link and remind me to follow it on GitHub until it is merged or closed. Check review and merge status when I ask. Verify each review comment, including bot feedback, against the current change and the linked rules. Fix real issues, test the fix, and update the same PR when allowed. Show me what changed and draft a reply for me to review. If feedback doesn't apply, draft a reply explaining why.
 
 4. Free up space when I ask
 Show me the largest generated build directories, what can be rebuilt, what would need to be downloaded again, and how much space cleanup could recover. Suggest the project's supported cleanup command if it has one. Leave source files, uncommitted work, and project assets alone. Ask me to approve the exact paths before deleting anything.
