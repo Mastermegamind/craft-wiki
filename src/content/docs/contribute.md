@@ -47,6 +47,10 @@ If you want to continue someone else's open pull request (PR), ask the author on
 
 Before opening a PR, review the changes and have your assistant summarize what you verified and what still needs checking. Use the [pull request standard](https://github.com/storytold/craft-contrib/blob/main/standards/pull-requests.md#description) to write the description.
 
+### Follow your pull request through review
+
+Keep checking the PR on GitHub until its status reads **Merged** or it is closed. If a reviewer asks for a change, give your assistant the review comment and ask it to make the change, run the relevant tests, and update the same PR. Review what changed and reply promptly so the reviewer knows it's ready for another look.
+
 ## 3. Free up space after old builds
 
 Build outputs can take up a lot of disk space. Use this prompt when you need to reclaim space.
