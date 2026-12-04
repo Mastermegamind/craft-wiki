@@ -50,7 +50,7 @@ Nix: `nix run github:storytold/lightcraft` runs the desktop app. The repository'
 
 ### FreeBSD
 
-Current prebuilt FreeBSD releases require FreeBSD 15.1 or later. FreeBSD 14.x is not supported by these binaries.
+FreeBSD 15.1 or later is required. FreeBSD 14.x is not supported.
 
 Download `lightcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM) and unpack it.
 

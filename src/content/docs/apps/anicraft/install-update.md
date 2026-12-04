@@ -44,7 +44,7 @@ ARM64 builds (`aarch64`) and RISC-V builds (`riscv64`) are also available for Li
 
 ### FreeBSD
 
-Current prebuilt FreeBSD releases require FreeBSD 15.1 or later. FreeBSD 14.x is not supported by these binaries.
+FreeBSD 15.1 or later is required. FreeBSD 14.x is not supported.
 
 Download `anicraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64`), extract the archive, and run `anicraft`.
 

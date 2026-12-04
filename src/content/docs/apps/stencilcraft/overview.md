@@ -29,7 +29,7 @@ It imports SVG, SVGZ, DXF, PDF, EPS, AI and raster images (for tracing), and exp
 
 ## What you need
 
-- Windows (64-bit, ARM64 or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD.
+- Windows (64-bit, ARM64 or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 - No account or internet connection required to run.
 
 ## Guides
