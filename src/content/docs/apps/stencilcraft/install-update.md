@@ -52,6 +52,8 @@ ARM64 builds (`aarch64` in place of `x86_64`) are also published, along with RIS
 
 ### FreeBSD
 
+FreeBSD 15.1 or later is required. FreeBSD 14.x is not supported.
+
 Download `stencilcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM64) and unpack it.
 
 ## Build from source
