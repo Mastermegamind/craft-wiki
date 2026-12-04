@@ -52,6 +52,8 @@ Community packages are not maintained by the WordCraft team.
 
 ### FreeBSD
 
+Current prebuilt FreeBSD releases require FreeBSD 15.1 or later. FreeBSD 14.x is not supported by these binaries.
+
 Download `wordcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM64) and unpack it.
 
 ### In a browser

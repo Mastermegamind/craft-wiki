@@ -56,6 +56,8 @@ Gentoo: the community [::snakebyte overlay](https://github.com/switch87/snakebyt
 
 ### FreeBSD
 
+Current prebuilt FreeBSD releases require FreeBSD 15.1 or later. FreeBSD 14.x is not supported by these binaries.
+
 Download `photocraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM). The tarball is laid out like `/usr/local`. Install the libraries it needs, then unpack it there:
 
 ```bash

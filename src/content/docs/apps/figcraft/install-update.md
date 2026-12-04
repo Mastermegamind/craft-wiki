@@ -48,6 +48,8 @@ The builds need glibc 2.35 or newer, as in Ubuntu 22.04 and later.
 
 ### FreeBSD
 
+Current prebuilt FreeBSD releases require FreeBSD 15.1 or later. FreeBSD 14.x is not supported by these binaries.
+
 Download `figcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64`) and unpack it into `/usr/local`:
 
 ```bash

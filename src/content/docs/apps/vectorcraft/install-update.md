@@ -56,6 +56,8 @@ Every format also has an ARM64 build (`aarch64` in place of `x86_64`). For RISC-
 
 ### FreeBSD
 
+Current prebuilt FreeBSD releases require FreeBSD 15.1 or later. FreeBSD 14.x is not supported by these binaries.
+
 Download `vectorcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM) and unpack it.
 
 ### In a browser
